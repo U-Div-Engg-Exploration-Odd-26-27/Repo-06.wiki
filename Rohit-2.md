@@ -1,67 +1,78 @@
 <html>
 <body>
-<!--StartFragment--><html><head></head><body><h1>Narwal Freo X Ultra</h1>
-<p><img src="https://www.androidheadlines.com/wp-content/uploads/2024/04/AH-Narwal-Freo-X-Ultra-Review-15-scaled.webp" alt="Narwal Freo X Ultra"></p>
-<p><strong>Product type:</strong> 2-in-1 robot vacuum and mop with self-cleaning base</p>
+<!--StartFragment--><html><head></head><body><h1>Roborock Qrevo S</h1>
+<p><img src="https://claude.ai/chat/images/roborock-qrevo-s.jpg" alt="Roborock Qrevo S"></p>
+<p><strong>Product type:</strong> 2-in-1 robot vacuum and mop with self-empty/wash dock</p>
 <h2>1. Specifications</h2>
 
 Parameter | Details
 -- | --
-Suction power | 8,200 Pa
-Mop rotation | 180 rpm
-Noise level | 58 dB (comparison site)
-Dust capacity | 2.5 L (comparison site)
+Brand / Model | Roborock Qrevo S
+Suction power | 7,000 Pa
+Battery | Li-ion
+Maximum runtime | 180 min
+Navigation | LiDAR laser navigation
+Noise level | 67 dB max
+Smart home | Amazon Alexa, Google Assistant
+Release date | August 2024 (listing)
 
 
 <h2>Source</h2>
-<p><a href="https://appleinsider.com/articles/24/06/25/narwal-freo-x-ultra-review-smart-and-powerful-whole-home-cleaning">appleinsider.com</a></p></body></html><!--EndFragment-->
+<p><a href="https://galaxus.fr/en/s2/product/roborock-qrevo-s-vacuum-mopping-robot-robot-vacuum-cleaners-46485038">galaxus.fr</a></p></body></html><!--EndFragment-->
 </body>
-</html># Narwal Freo X Ultra
+</html># Roborock Qrevo S
 
-![Narwal Freo X Ultra](https://www.androidheadlines.com/wp-content/uploads/2024/04/AH-Narwal-Freo-X-Ultra-Review-15-scaled.webp)
+![Roborock Qrevo S](images/roborock-qrevo-s.jpg)
 
-**Product type:** 2-in-1 robot vacuum and mop with self-cleaning base
+**Product type:** 2-in-1 robot vacuum and mop with self-empty/wash dock
 
 ## 1. Specifications
 
 | Parameter | Details |
 |---|---|
-| Suction power | 8,200 Pa |
-| Mop rotation | 180 rpm |
-| Noise level | 58 dB (comparison site) |
-| Dust capacity | 2.5 L (comparison site) |
+| Brand / Model | Roborock Qrevo S |
+| Suction power | 7,000 Pa |
+| Battery | Li-ion |
+| Maximum runtime | 180 min |
+| Navigation | LiDAR laser navigation |
+| Noise level | 67 dB max |
+| Smart home | Amazon Alexa, Google Assistant |
+| Release date | August 2024 (listing) |
 
 ## 2. Dimension
 
 | Part | Details |
 |---|---|
-| Product dimensions | Not found in sources |
-| Net weight | 28.11 lbs (comparison site, likely with base) |
+| Robot height | 9.65 cm |
+| Base station height | 35 cm |
+| Net weight | Not found in sources |
 
 ## 3. Features
 
-- Two triangular mops that lift over rugs
-- Base station cleans the mops and disinfects the dust bag
-- Tangle-free brush design
-- DirtSense technology
-- Three sensors for 360-degree coverage
+- Vacuums and mops in one robot
+- Main rubber brush and dual spinning mops that lift automatically on carpet
+- Station empties the dust bin automatically and refills the water tank
+- Self-cleaning mop pads
+- Carpet detection and staircase-safe sensing
+- Scheduling, room zones and no-go zones in the Roborock app
 
 ## 4. Cost
 
-- Price not found in sources
+- List price: US$799.99 (EU recommended price EUR 799)
+- India price: not found in sources
 
 ## 5. Parts by subfunction (Team 06 sheet)
 
 | Serial No. | Subfunction | Part / means used |
 |---|---|---|
-| 1 | Navigation and mapping | Periscope tower sensor array (type not detailed) |
+| 1 | Navigation and mapping | LiDAR laser navigation |
 | 2 | Locomotion / drive | Not stated in sources |
-| 3 | Cleaning mechanism | Tangle-free brush, 2 side brushes, 2 triangular mops |
-| 4 | Drying / suction | 8,200 Pa suction |
-| 5 | Power supply | Battery not stated |
-| 6 | Obstacle detection | 3 sensors, 360-degree obstacle/stair avoidance |
+| 3 | Cleaning mechanism | Main rubber brush, dual spinning mops with carpet lift, self-cleaning mop pads |
+| 4 | Drying / suction | 7,000 Pa suction |
+| 5 | Power supply | Li-ion battery, up to 180 min |
+| 6 | Obstacle detection | Infrared sensor, obstacle detector, staircase-safe sensing |
 | 7 | Control unit / devkit | Not stated in sources |
 
 ## Source
 
-[[appleinsider.com](https://appleinsider.com/articles/24/06/25/narwal-freo-x-ultra-review-smart-and-powerful-whole-home-cleaning)](https://appleinsider.com/articles/24/06/25/narwal-freo-x-ultra-review-smart-and-powerful-whole-home-cleaning)
+[[galaxus.fr](https://galaxus.fr/en/s2/product/roborock-qrevo-s-vacuum-mopping-robot-robot-vacuum-cleaners-46485038)](https://galaxus.fr/en/s2/product/roborock-qrevo-s-vacuum-mopping-robot-robot-vacuum-cleaners-46485038)
