@@ -61,3 +61,4 @@ Self-emptying | No
 ## Source
 
 [[smarthousegears.com](https://smarthousegears.com/compare/robot-vacuum-cleaners/ecovacs-deebot-y1-pro-vs-ilife-a30-pro)](https://smarthousegears.com/compare/robot-vacuum-cleaners/ecovacs-deebot-y1-pro-vs-ilife-a30-pro)
+<img width="500" height="500" alt="image" src="https://github.com/user-attachments/assets/84247ba7-6a5f-4c0e-b854-37a833137fc6" />
