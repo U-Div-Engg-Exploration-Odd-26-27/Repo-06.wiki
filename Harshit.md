@@ -72,3 +72,5 @@ Coverage | About 2,000 sq ft per charge
 ## Source
 
 [[beebom.com](https://beebom.com/xiaomi-robot-vacuum-mop-2-pro-launched-india/)](https://beebom.com/xiaomi-robot-vacuum-mop-2-pro-launched-india/)
+<img width="860" height="387" alt="image" src="https://github.com/user-attachments/assets/a29471ff-312b-48c1-99cc-5f1628c68473" />
+
