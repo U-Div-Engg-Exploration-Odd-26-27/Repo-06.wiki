@@ -76,3 +76,4 @@ Release date | August 2024 (listing)
 ## Source
 
 [[galaxus.fr](https://galaxus.fr/en/s2/product/roborock-qrevo-s-vacuum-mopping-robot-robot-vacuum-cleaners-46485038)](https://galaxus.fr/en/s2/product/roborock-qrevo-s-vacuum-mopping-robot-robot-vacuum-cleaners-46485038)
+<img width="860" height="860" alt="image" src="https://github.com/user-attachments/assets/015f927b-7fc7-4c7e-8e01-236b483551f9" />
