@@ -73,3 +73,4 @@ Noise level | 68.5 dB max (retailer listing)
 ## Source
 
 [[smartrobotreviews.com](https://smartrobotreviews.com/s/robot-vacuums/roborock-s8-pro-ultra-vs-s8-vs-s8/)](https://smartrobotreviews.com/s/robot-vacuums/roborock-s8-pro-ultra-vs-s8-vs-s8/)
+<img width="860" height="484" alt="image" src="https://github.com/user-attachments/assets/781dd019-7c44-4be6-affe-d3bce21c3595" />
