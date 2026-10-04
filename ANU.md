@@ -1,23 +1,4 @@
-
-<img width="6000" height="6000" alt="image" src="https://github.com/user-attachments/assets/acdab4f8-7000-4e02-999a-eeb86bd6b7f0" />
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
+<img width="6000" height="6000" alt="image" src="https://github.com/user-attachments/assets/720c17af-938c-40f8-b409-70bb45acbde0" />
 <!DOCTYPE html><html><head><meta charset="utf-8"><title>ECOVACS DEEBOT MINI</title>
 <style>body{font-family:Arial;max-width:700px;margin:20px auto;padding:0 12px}h2{color:#0a7cff}img{max-width:100%;max-height:260px;display:block;margin:auto}table{width:100%;border-collapse:collapse;margin-bottom:10px}td,th{border:1px solid #ccc;padding:6px;text-align:left}th{background:#eef3fa;width:35%}</style></head><body>
 <h1>ECOVACS DEEBOT MINI</h1>
