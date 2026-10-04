@@ -63,3 +63,4 @@ Self-emptying | No
 ## Source
 
 [[smarthousegears.com](https://smarthousegears.com/compare/robot-vacuum-cleaners/ecovacs-deebot-n20-pro-vs-ilife-a30-pro)](https://smarthousegears.com/compare/robot-vacuum-cleaners/ecovacs-deebot-n20-pro-vs-ilife-a30-pro)
+<img width="500" height="500" alt="image" src="https://github.com/user-attachments/assets/4b7dfe17-7364-47fe-8214-02f540ce52b3" />
