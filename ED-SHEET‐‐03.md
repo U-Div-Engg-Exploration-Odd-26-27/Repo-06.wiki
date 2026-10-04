@@ -83,3 +83,9 @@
 |            | Portability           | 0               | The weight is approximately the same; the added motor weight is balanced by the 3-prong sweeping brush |
 |            | Use of standard parts | (+)             | Arduino Mega, ultrasonic sensor and stepper motor have universal wiring diagram and extensive open source |
 |            | Cost                  | (-)             | The cost is increased due to Arduino Mega, stepper motor and diaphragm pump              |
+
+<img width="1156" height="1589" alt="image" src="https://github.com/user-attachments/assets/2f4af17b-7bda-4f74-bf14-eae8c8451f92" />
+<img width="1599" height="1131" alt="image" src="https://github.com/user-attachments/assets/ea2da93d-8995-409d-a06f-2649666be14f" />
+<img width="1106" height="1553" alt="image" src="https://github.com/user-attachments/assets/067ffa40-b4b4-402e-9f76-04cf912dd8ad" />
+<img width="1098" height="1498" alt="image" src="https://github.com/user-attachments/assets/ac2eb7f1-56cd-411a-92a0-862ce9e1a499" />
+<img width="1558" height="1090" alt="image" src="https://github.com/user-attachments/assets/2e22f650-013f-435f-9bcd-3485f0e6b98a" />
