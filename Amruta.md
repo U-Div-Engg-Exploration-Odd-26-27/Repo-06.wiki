@@ -1,9 +1,3 @@
-<html>
-<body>
-<!--StartFragment--><html><head></head><body><h1>Dreame L10s Ultra</h1>
-<p><img src="https://b2c-contenthub.com/wp-content/uploads/2023/06/Dreame-L10s-Ultra_01.png?w=1200" alt="Dreame L10s Ultra"></p>
-<p><strong>Product type:</strong> 2-in-1 robot vacuum and mop with auto-wash dock</p>
-<h2>1. Specifications</h2>
 
 Parameter | Details
 -- | --
