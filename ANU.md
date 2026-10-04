@@ -1,24 +1,75 @@
-<img width="6000" height="6000" alt="image" src="https://github.com/user-attachments/assets/720c17af-938c-40f8-b409-70bb45acbde0" />
-<!DOCTYPE html><html><head><meta charset="utf-8"><title>ECOVACS DEEBOT MINI</title>
-<style>body{font-family:Arial;max-width:700px;margin:20px auto;padding:0 12px}h2{color:#0a7cff}img{max-width:100%;max-height:260px;display:block;margin:auto}table{width:100%;border-collapse:collapse;margin-bottom:10px}td,th{border:1px solid #ccc;padding:6px;text-align:left}th{background:#eef3fa;width:35%}</style></head><body>
-<h1>ECOVACS DEEBOT MINI</h1>
-<img src="" alt="ECOVACS DEEBOT MINI">
+<html>
+<body>
+<!--StartFragment--><html><head></head><body><h1>Roborock S8 Pro Ultra</h1>
+<p><img src="https://claude.ai/chat/images/roborock-s8-pro-ultra.jpg" alt="Roborock S8 Pro Ultra"></p>
+<p><strong>Product type:</strong> 2-in-1 robot vacuum and mop with self-empty/wash dock</p>
 <h2>1. Specifications</h2>
-<table><tr><th>Parameter</th><th>Details</th></tr>
-<tr><td>Type</td><td>Compact robot vacuum and mop</td></tr>
-<tr><td>Suction</td><td>About 5,000 Pa (approx.)</td></tr>
-<tr><td>Navigation</td><td>Smart mapping, app control</td></tr>
-<tr><td>Battery</td><td>About 2-3 hours (approx.)</td></tr>
-<tr><td>Dustbin</td><td>Small, bagless</td></tr>
-<tr><td>Connectivity</td><td>Wi-Fi + ECOVACS HOME app</td></tr>
-<tr><td>Warranty</td><td>1 year</td></tr></table>
-<h2>2. Dimensions</h2>
-<table><tr><th>Part</th><th>Details</th></tr>
-<tr><td>Size</td><td>Mini, fits under sofas and beds</td></tr>
-<tr><td>Weight</td><td>About 2-3 kg</td></tr></table>
-<h2>3. Features</h2>
-<ul><li>Vacuums and mops in one pass</li><li>Reaches narrow gaps</li><li>Schedules and zones from phone</li><li>Good for small flats</li></ul>
-<h2>4. Cost</h2><p><b>Approx. Rs. 15,000 - 25,000</b></p>
-</body></html>
+
+Parameter | Details
+-- | --
+Suction power | 6,000 Pa
+Battery | 5,200 mAh Li-ion
+Maximum runtime | Up to 180 min (quiet mode)
+Navigation | PreciSense LiDAR + structured light
+Water tank | 0.2 L
+Dust bin | 0.35 L
+Noise level | 68.5 dB max (retailer listing)
 
 
+<h2>Source</h2>
+<p><a href="https://smartrobotreviews.com/s/robot-vacuums/roborock-s8-pro-ultra-vs-s8-vs-s8/">smartrobotreviews.com</a></p></body></html><!--EndFragment-->
+</body>
+</html># Roborock S8 Pro Ultra
+
+![Roborock S8 Pro Ultra](images/roborock-s8-pro-ultra.jpg)
+
+**Product type:** 2-in-1 robot vacuum and mop with self-empty/wash dock
+
+## 1. Specifications
+
+| Parameter | Details |
+|---|---|
+| Suction power | 6,000 Pa |
+| Battery | 5,200 mAh Li-ion |
+| Maximum runtime | Up to 180 min (quiet mode) |
+| Navigation | PreciSense LiDAR + structured light |
+| Water tank | 0.2 L |
+| Dust bin | 0.35 L |
+| Noise level | 68.5 dB max (retailer listing) |
+
+## 2. Dimension
+
+| Part | Details |
+|---|---|
+| Product dimensions | 353 x 350 x 96.5 mm |
+| Net weight | 14.4 kg (retailer listing, likely including dock) |
+
+## 3. Features
+
+- Vacuums and mops in one pass
+- VibraRise 2.0 vibrating mop, about 3,000 vibrations/min
+- Mop lifts automatically over carpet
+- Dock empties the bin, washes and dries the mop, and refills water
+- Reactive 3D obstacle recognition
+
+## 4. Cost
+
+- List price: US$1,599.99
+- Retail example: about EUR 1,131 (EU store)
+- India price: not found in sources
+
+## 5. Parts by subfunction (Team 06 sheet)
+
+| Serial No. | Subfunction | Part / means used |
+|---|---|---|
+| 1 | Navigation and mapping | PreciSense LiDAR (LDS) with 2D/3D mapping |
+| 2 | Locomotion / drive | Not stated in sources |
+| 3 | Cleaning mechanism | Dual rubber roller (DuoRoller) + vibrating mop |
+| 4 | Drying / suction | 6,000 Pa suction motor |
+| 5 | Power supply | 5,200 mAh Li-ion, up to 180 min |
+| 6 | Obstacle detection | Reactive 3D structured-light recognition |
+| 7 | Control unit / devkit | Not stated in sources |
+
+## Source
+
+[[smartrobotreviews.com](https://smartrobotreviews.com/s/robot-vacuums/roborock-s8-pro-ultra-vs-s8-vs-s8/)](https://smartrobotreviews.com/s/robot-vacuums/roborock-s8-pro-ultra-vs-s8-vs-s8/)
