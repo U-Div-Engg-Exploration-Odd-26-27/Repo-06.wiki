@@ -89,23 +89,7 @@
 
 
 
+<img width="1600" height="589" alt="image" src="https://github.com/user-attachments/assets/2f880298-e645-425f-9abc-97098a296b25" />
 
 
-                          Smart Floor Cleaning Machine
-                                       |
-   +-------------------+---------------+---------------+-------------------+------------------+
-   |                   |               |               |                   |                  |
-1. Navigation     2. Surface      3. Suction &    4. Power &         5. Scheduling &    6. Sensing &
-   & Mapping         Cleaning        Collection      Charging           Automation         Alerts
-   |                   |               |               |                   |                  |
-   +-- 1.1 Path        +-- 2.1         +-- 3.1         +-- 4.1 Auto        +-- 5.1 Cleaning   +-- 6.1 Cliff
-   |   Planning        |   Vacuuming   |   Adjustable  |   Docking         |   Schedule       |   Detection
-   |                   |               |   Suction     |                   |                  |
-   +-- 1.2 Room        +-- 2.2         +-- 3.2 Dust    +-- 4.2 Battery     +-- 5.2 Remote     +-- 6.2 Dirt
-   |   Mapping         |   Sweeping    |   & Debris    |   Monitoring      |   Control        |   Sensors
-   |                   |               |   Collection  |                   |                  |
-   +-- 1.3             +-- 2.3         +-- 3.3 Dirt    +-- 4.3 Power       +-- 5.3 Voice &    +-- 6.3 Obstacle
-       Localization    |   Mopping         Bin             Management         App Control    |   Detection
-                       |                   Management                                       |
-                       +-- 2.4 Carpet                                                       +-- 6.4 Status
-                           Cleaning                                                             Notifications           |
+                     
