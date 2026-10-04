@@ -67,3 +67,4 @@ Weight | 10.36 lbs (comparison site)
 ## Source
 
 [[smarthousegears.com](https://smarthousegears.com/compare/robot-vacuum-cleaners/ilife-a30-pro-vs-xiaomi-robot-vacuum-x10)](https://smarthousegears.com/compare/robot-vacuum-cleaners/ilife-a30-pro-vs-xiaomi-robot-vacuum-x10)
+<img width="300" height="300" alt="image" src="https://github.com/user-attachments/assets/741da702-30b5-448a-86b6-108302be0d63" />
