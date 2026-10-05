@@ -11,7 +11,7 @@
 | 9       | Is there an indicator light to show battery status?    | Yes, a basic LED indicator shows charge level and notifies you during low battery.           |           | ✓        |            |
 | 10      | Can it collect pet hair effectively?                   | Yes, the brush roller is designed to handle common debris including pet hair.                |           | ✓        |            |
 | 11      | Does it have any electronic controls?                  | Just a simple on/off switch, no complex circuitry.                                           |           | ✓        |            |
-| 12      | What will this machine cost me?                        | It's priced in the range of 3000-5000 per unit.                                              |           |          | ✓          |
+| 12      | What will this machine cost me?                        | It's priced in the range of 15000-25000 per unit.                                              |           |          | ✓          |
 | 13      | Will it fit in my storage space?                       | Yes, it's designed to fit in a small utility closet, under 40 cm wide.                       |           |          | ✓          |
 | 14      | How long will it run on a single charge?               | At least 90 minutes of continuous operation per charge.                                      |           |          | ✓          |
 | 15      | How heavy is it to move it?                            | Under 5 kg, so it's easy to lift and reposition.                                             |           |          | ✓          |
