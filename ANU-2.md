@@ -1,3 +1,5 @@
+<img width="860" height="645" alt="image" src="https://github.com/user-attachments/assets/684375b6-394c-48cb-b474-8780e374a33a" />
+
 <html>
 <body>
 <!--StartFragment--><html><head></head><body><h1>iRobot Roomba Combo j7+</h1>
@@ -70,4 +72,3 @@ Max threshold | 16 mm
 ## Source
 
 [[smartrobotreviews.com](https://smartrobotreviews.com/g/rv/irobot-roomba-combo-j7)](https://smartrobotreviews.com/g/rv/irobot-roomba-combo-j7)
-<img width="860" height="645" alt="image" src="https://github.com/user-attachments/assets/684375b6-394c-48cb-b474-8780e374a33a" />
