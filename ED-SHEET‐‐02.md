@@ -40,7 +40,7 @@
 | Sl. No. | Subfunctions           | Means 1               | Means 2                  | Means 3                 | Means 4                | Means 5                      |
 |---------|------------------------|-----------------------|--------------------------|-------------------------|------------------------|------------------------------|
 | 1       | Navigation and Mapping | IR Proximity Sensor   | Ultrasonic Sensor        | Time of Flight and IMU  | Camera Module          | IR Line-Tracking Sensor Array|
-| 2       | Locomotion/Drive       | BO Gear Motor         | Stepper Motor            | DC Metal Gear Motor     | Planetary Gear Motor   | -                            |
+| 2       | Locomotion/Drive       | BO Gear Motor         | Stepper Motor            | DC Metal Gear Motor     | Planetary Gear Motor   | stepper motor                           |
 | 3       | Cleaning Mechanism     | 3-Prong Side Brush    | Counter-Rotating Brush   | Cylindrical Roller      | Cylindrical Rollers    | 3-Prong Side Sweeping Brush  |
 | 4       | Drying/Suction         | Axial Fan             | Diaphragm Air Pump       | Centrifugal Blower      | Centrifugal Blower     | Mini Diaphragm Pump          |
 | 5       | Power Supply           | NiMH Battery Pack     | LiPo Battery Pack        | LiFePO4 or 21700 Li-ion | 18650 Lithium-Ion Pack | 3S 18650 Battery with BMS    |
