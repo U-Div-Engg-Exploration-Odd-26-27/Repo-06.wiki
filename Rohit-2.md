@@ -1,3 +1,5 @@
+<img width="860" height="860" alt="image" src="https://github.com/user-attachments/assets/015f927b-7fc7-4c7e-8e01-236b483551f9" />
+
 <html>
 <body>
 <!--StartFragment--><html><head></head><body><h1>Roborock Qrevo S</h1>
